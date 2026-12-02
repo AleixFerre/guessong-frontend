@@ -10,7 +10,7 @@
     "test": "ng test",
     "lint": "bun run eslint . --ext .ts --fix",
     "prepare": "husky install",
-    "deploy": "ng deploy --base-href=https://aleixferre.github.io/guessong-frontend/"
+    "deploy": "ng deploy --base-href=/guessong-frontend/"
   },
   "lint-staged": {
     "*.{ts,html,css,json}": [
